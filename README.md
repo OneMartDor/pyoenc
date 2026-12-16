@@ -2,12 +2,18 @@
 Script Encrypt/obfuscate with python termux 
 
 ```
-pkg update && pkg upgrade 
+pkg update && pkg upgrade
+``` 
 pkg install python
+```
 pkg install python-pip
+```
 pkg install git
+```
 git clone https://github.com/OneMartDor/pyoenc
-cd pyoenc
+```
+cd /storage/emulated/0/Download/pyoenc
+```
 python encrypt.py
 ```
 
